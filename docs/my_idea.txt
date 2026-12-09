@@ -1,0 +1,14 @@
+A homegrown Pakistani social media app could keep ad revenue inside the country instead of sending tens of billions of rupees abroad to foreign platforms. Reports indicate that YouTube, Facebook, Instagram, and TikTok pull over Rs 100 billion in ad spend out of Pakistan annually, while millions of local users and businesses stay active online. [1] (https://www.facebook.com/voicepkdotnet/videos/rs-100-billion-in-digital-advertising-but-pakistans-traditional-media-is-struggl/3090376651354385/), [2] (https://arslan.pk/digital-marketing-in-pakistan/), [3] (https://pixelscape.com.pk/social-media-advertising-pakistan/)
+
+Why the Idea Makes Sense
+
+• Keeping ad spend local: Local businesses spend heavily on foreign ad tools to reach Pakistani buyers, while much of that money leaves the country. [1] (https://www.facebook.com/voicepkdotnet/videos/rs-100-billion-in-digital-advertising-but-pakistans-traditional-media-is-struggl/3090376651354385/)
+• Solving monetization gaps: Creators in Pakistan often hit hurdles with international payout systems, regional restrictions, and lower local ad rates. [1] (https://www.facebook.com/qubair.bhoot.3/videos/why-insta-dont-pay-pakistani-content-creators-the-reason-behind-this-is-a-busine/1767671357652041/), [2] (https://www.facebook.com/arabnewspk/posts/opinion-pakistani-creators-can-build-global-audiences-but-payment-barriers-and-i/1447639174193252/)
+• Built-in social & commerce features: A local platform can combine everyday social feeds and communities with local buying, selling, and service listings tailored to Pakistani habits. [1] (https://www.facebook.com/innovistaofficial/videos/pakistans-own-social-media-marketplace-is-finally-here-not-just-social-media-a-p/2026517177973876/), [2] (https://www.facebook.com/majidkhancbm/videos/asani/2270957503730007/)
+
+Biggest Hurdles to Overcome
+
+• Network effects: Getting people to switch from apps they already use daily (like YouTube, Facebook, Instagram, TikTok, and WhatsApp) is tough. [1] (https://arslan.pk/digital-marketing-in-pakistan/), [2] (https://pixelscape.com.pk/social-media-advertising-pakistan/)
+• Ad budget & margins: Ad rates in local currency are typically much lower than Western markets, so sharing ad revenue with creators while covering heavy server, video hosting, and moderation costs requires careful math. [1] (https://ismailblogger.com/blog/earn-100-dollars-a-day-pakistan/), [2] (https://www.facebook.com/qubair.bhoot.3/videos/why-insta-dont-pay-pakistani-content-creators-the-reason-behind-this-is-a-busine/1767671357652041/)
+• Trust & safety: Strong moderation, spam prevention, and reliable local payment flows are essential from day one.
+Are you thinking about building an MVP, pitching investors, or researching existing local platforms like Asani? Let me know what you want to tackle first.

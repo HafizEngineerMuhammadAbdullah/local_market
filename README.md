@@ -116,25 +116,6 @@ Tell me your MySQL setup (XAMPP or MySQL Server), how many days you have left, a
 
 Search for `health|api/health`
 
-Read 
-Completed with input: {
-  "path": "C:\\Users\\A1\\Desktop\\Project Section\\DBMS_Project_Section\\local_market\\backend\\package.json"
-}
-
-Read 
-Completed with input: {
-  "path": "C:\\Users\\A1\\Desktop\\Project Section\\DBMS_Project_Section\\local_market\\backend\\src\\app.js"
-}
-
-Read 
-Completed with input: {
-  "path": "C:\\Users\\A1\\Desktop\\Project Section\\DBMS_Project_Section\\local_market\\backend\\src\\controllers\\health.controller.js"
-}
-
-Read 
-Completed with input: {
-  "path": "C:\\Users\\A1\\Desktop\\Project Section\\DBMS_Project_Section\\local_market\\backend\\src\\models\\health.model.js"
-}
 
 Read 
 Completed with input: {

@@ -20,6 +20,7 @@ app.use((req, res) => {
   res.status(404).json({ error: 'Route not found' });
 });
 
+
 // --- Must be LAST: catches any error thrown by a route ---
 app.use(errorHandler);
 

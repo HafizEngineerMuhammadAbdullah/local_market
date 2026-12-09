@@ -10,7 +10,7 @@ import pool from './src/config/db.js'; // the MySQL connection pool
 
 const PORT = process.env.PORT || 5000;
 
-async function start() {
+async function startServer() {
   try {
     // 2) Prove the database is reachable BEFORE accepting requests.
     const connection = await pool.getConnection();
@@ -27,4 +27,4 @@ async function start() {
   }
 }
 
-start();
+startServer();
