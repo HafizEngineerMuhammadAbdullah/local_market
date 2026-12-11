@@ -10,7 +10,13 @@ import pool from './src/config/db.js'; // the MySQL connection pool
 
 const PORT = process.env.PORT || 5000;
 
-async function startServer() {
+async function start() {
+  // Login tokens are signed with this secret; without it nothing can be trusted.
+  if (!process.env.JWT_SECRET) {
+    console.error('JWT_SECRET is missing. Add it to your .env file.');
+    process.exit(1);
+  }
+
   try {
     // 2) Prove the database is reachable BEFORE accepting requests.
     const connection = await pool.getConnection();
@@ -27,4 +33,4 @@ async function startServer() {
   }
 }
 
-startServer();
+start();

@@ -3,6 +3,8 @@ import express from 'express';
 import cors from 'cors';
 
 import healthRoutes from './routes/health.routes.js';
+import authRoutes from './routes/auth.routes.js';
+import businessRoutes from './routes/business.routes.js';
 import errorHandler from './middleware/errorHandler.js';
 
 const app = express();
@@ -13,13 +15,14 @@ app.use(express.json());                           // turn JSON request bodies i
 
 // --- Routes ---
 app.use('/api/health', healthRoutes);
-// Later slices add lines like:  app.use('/api/auth', authRoutes);
+app.use('/api/auth', authRoutes);
+app.use('/api/business', businessRoutes);
+// Later slices add more lines like these.
 
 // --- If no route matched above, answer 404 in JSON ---
 app.use((req, res) => {
   res.status(404).json({ error: 'Route not found' });
 });
-
 
 // --- Must be LAST: catches any error thrown by a route ---
 app.use(errorHandler);
