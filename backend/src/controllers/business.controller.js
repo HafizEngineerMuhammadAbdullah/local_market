@@ -3,6 +3,7 @@ import HttpError from '../utils/HttpError.js';
 import { requiredString, optionalString } from '../utils/validate.js';
 import { createBusiness, findBusinessByUserId } from '../models/business.model.js';
 
+
 // MySQL BOOLEAN comes back as 0/1; the API contract promises true/false.
 function toBusiness(row) {
   return {
